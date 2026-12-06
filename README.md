@@ -4,6 +4,9 @@ Open research by **Grainz Digital**.
 
 **60 anonymized local-business observations · 18 sectors · Antalya, Türkiye · captured 2026-08-24**
 
+[![CI](https://github.com/grainzdigital/antalya-local-search-visibility-2026/actions/workflows/ci.yml/badge.svg)](https://github.com/grainzdigital/antalya-local-search-visibility-2026/actions/workflows/ci.yml)
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/grainzdigital/antalya-local-search-visibility-2026/badge)](https://securityscorecards.dev/viewer/?uri=github.com/grainzdigital/antalya-local-search-visibility-2026)
+
 ## Why this exists
 Local SEO advice often uses generic thresholds. This dataset provides a small, transparent and reproducible benchmark based on businesses surfaced prominently in local-search style discovery across multiple Antalya sectors.
 
